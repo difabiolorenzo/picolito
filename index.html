@@ -509,6 +509,17 @@
             <input type="file" id="input_csv" name="avatar" accept=".csv"/> -->
 
 
+            <!-- Bandeau « Picolito devient Galopin » : visible seulement en mode debug (DEBUG_carthage) -->
+            <div id="galopin_banner" class="galopin_banner d-none" role="note">
+                <div class="galopin_banner_deck" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+                <div class="galopin_banner_body">
+                    <p id="text_galopin_banner_title" class="galopin_banner_title">text_galopin_banner_title</p>
+                    <p id="text_galopin_banner_text" class="galopin_banner_text">text_galopin_banner_text</p>
+                </div>
+                <a id="text_galopin_banner_try" class="galopin_banner_try" href="https://difabiolorenzo.github.io/galopin/">text_galopin_banner_try</a>
+                <button type="button" id="galopin_banner_close" class="galopin_banner_close" aria-label="galopin_banner_close" onclick="document.getElementById('galopin_banner').classList.add('d-none')">&times;</button>
+            </div>
+
             <div id="navbar_menu" class="pb-3 d-flex flex-wrap">
                 <ul class="d-flex nav nav-pills flex-wrap gap-1" role="tablist">
                     <li class="nav-item" role="presentation">
@@ -617,6 +628,7 @@
                     <p><button type="button" class="btn btn-link p-0" id="text_prevention_panel" data-bs-toggle="modal" data-bs-target="#safety_and_cookie_modal">text_prevention_panel</button></p>
                     <p><a id="text_gamemode_menu" href="https://github.com/difabiolorenzo/picolito/">GitHub</a></p>                        
                     <p><a id="text_settings_information_signal_bug" href="https://github.com/difabiolorenzo/picolito/issues">text_settings_information_signal_bug</a></p>
+                    <p><a id="text_settings_galopin_link" href="https://difabiolorenzo.github.io/galopin/">text_settings_galopin_link</a></p>
                 </div>
                 <div class="col-12 col-sm-6 col-xl-4 col-xxl-3">
                     <h4 id="text_settings_credits">text_settings_credits</h4>

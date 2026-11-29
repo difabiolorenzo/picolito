@@ -7,7 +7,7 @@
  * à l'installation.
  */
 
-const CACHE = "picolito-cache-v7";
+const CACHE = "picolito-cache-v8";
 
 const PRECACHE = [
     "./",

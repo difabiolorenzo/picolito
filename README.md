@@ -1,8 +1,23 @@
 # Picolito
 
+<p align="center">
+  <img src=".github/readme/banner.png" alt="Bannière de Picolito : le jeu à boire entre amis, directement dans le navigateur" width="100%">
+</p>
+
+> [!IMPORTANT]
+> **Picolito n'est plus développé.** : le jeu reste jouable en ligne, mais ne recevra plus de mises à jour.
+>
+> Le projet continue sous le nom **[Galopin](https://github.com/difabiolorenzo/galopin)**, avec une nouvelle interface et des packs de phrases originaux en cours d'écriture. Jouer à Galopin : https://difabiolorenzo.github.io/galopin/
+
 Application web reprenant le principe de **Picolo**. Jeu de boire en ligne depuis le navigateur (téléphone ou ordinateur) sans installation.
 
 Disponible en ligne : https://difabiolorenzo.github.io/picolito/
+
+<p align="center">
+  <img src=".github/readme/menu_light.png" alt="Menu principal, thème clair" width="200">
+  <img src=".github/readme/menu_dark.png" alt="Menu principal, thème sombre" width="200">
+  <img src=".github/readme/settings.png" alt="Paramètres" width="200">
+</p>
 
 Ceci est un projet personnel débuté vers 2019 pour corriger quelques problèmes du jeu original :
 - Les phrases sur les réseaux sociaux
@@ -26,6 +41,12 @@ L'application n'utilise que des données locales (cookies + `localStorage`) : li
 ## Picolo
 
 Chaque partie de `Picolo` compte jusqu'à 50 phrases ayant une couleur prédéfinie indiquant son objectif :
+
+<p align="center">
+  <img src=".github/readme/card_action.png" alt="Carte Action" width="200">
+  <img src=".github/readme/card_manche.png" alt="Carte Manche" width="200">
+  <img src=".github/readme/card_regle.png" alt="Carte Règle (virus)" width="200">
+</p>
 
 ### Probabilités
 
@@ -55,9 +76,17 @@ Les joueurs sont répartis en **2 équipes** (noms personnalisables), affichées
 
 ## Je n'ai jamais
 
+<p align="center">
+  <img src=".github/readme/je_n_ai_jamais.png" alt="Carte Je n'ai jamais" width="200">
+</p>
+
 Si vous avez déjà fait, vous en tirez les conséquences.
 
 ## Maillon Faible
+
+<p align="center">
+  <img src=".github/readme/maillon_faible.png" alt="Partie de Maillon Faible en cours" width="200">
+</p>
 
 Le but est de former une chaîne de bonnes réponses consécutives (6 par défaut) durant le temps de la manche (60 secondes).
 C'est la personne dont le prénom est le premier dans l'ordre alphabétique qui débute la manche.

@@ -69,7 +69,7 @@ function defaultVariables() {
     }
 
     game = {
-        picolito_version: "0.37.5",
+        picolito_version: "0.37.6",
         vanilla_db_index: VANILLA_DB_INDEX,
 
         mix_gamemode_list_picolo: [],
@@ -522,6 +522,7 @@ function DEBUG_carthage(debug) {
         // document.getElementById("debug_tools_placeholder").classList.remove("d-none");
         document.getElementById("debug_button_add_player").classList.remove("d-none");
         document.getElementById("debug_button_quit_debug").classList.remove("d-none");
+        document.getElementById("galopin_banner").classList.remove("d-none");
 
         // Modèle de base de données 
         document.getElementById("db_manager_experimental_section").classList.remove("d-none");
@@ -541,6 +542,7 @@ function DEBUG_carthage(debug) {
         // document.getElementById("debug_tools_placeholder").classList.add("d-none");
         document.getElementById("debug_button_add_player").classList.add("d-none");
         document.getElementById("debug_button_quit_debug").classList.add("d-none");
+        document.getElementById("galopin_banner").classList.add("d-none");
 
         // Modèle de base de données
         document.getElementById("db_manager_experimental_section").classList.add("d-none");

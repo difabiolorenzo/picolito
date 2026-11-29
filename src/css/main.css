@@ -1226,3 +1226,51 @@ div#db_explorer_list_list {
         animation: none !important;
     }
 }
+
+/* Bandeau « Picolito devient Galopin » (menu, mode debug seulement) : couleurs de la charte Galopin */
+.galopin_banner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 1rem;
+    padding: 12px 40px 12px 12px;
+    border-radius: 14px;
+    background: #15131C;
+    color: #F4F1EA;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, .18);
+}
+.galopin_banner.d-none { display: none; }
+.galopin_banner_deck { display: flex; gap: 3px; flex: none; }
+.galopin_banner_deck span { width: 10px; height: 15px; border-radius: 3px; }
+.galopin_banner_deck span:nth-child(1) { background: #3DDC84; transform: rotate(-8deg); }
+.galopin_banner_deck span:nth-child(2) { background: #5AB8FF; transform: rotate(-2deg); }
+.galopin_banner_deck span:nth-child(3) { background: #B48CFF; transform: rotate(3deg); }
+.galopin_banner_deck span:nth-child(4) { background: #FF9F43; transform: rotate(9deg); }
+.galopin_banner_body { flex: 1; min-width: 0; }
+.galopin_banner_body p { margin: 0; }
+.galopin_banner_title { font-weight: 700; font-size: 15px; line-height: 1.25; }
+.galopin_banner_name { color: #FFC107; }
+.galopin_banner_text { font-size: 13px; line-height: 1.3; color: #A9A3B8; }
+.galopin_banner_try {
+    flex: none;
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: #FFC107;
+    color: #1A1400;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+}
+.galopin_banner_try:hover, .galopin_banner_try:focus-visible { background: #FFD43B; color: #1A1400; }
+.galopin_banner_close {
+    position: absolute;
+    top: 4px;
+    right: 6px;
+    border: 0;
+    background: none;
+    color: #A9A3B8;
+    font-size: 20px;
+    line-height: 1;
+}
+.galopin_banner_close:hover, .galopin_banner_close:focus-visible { color: #F4F1EA; }
